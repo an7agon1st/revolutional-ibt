@@ -1,0 +1,12 @@
+# robots.txt — Revolutional IBT
+# https://revolutionalibt.ie
+
+User-agent: *
+Allow: /
+
+# Block any future admin or private directories
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://revolutionalibt.ie/sitemap.xml
